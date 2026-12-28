@@ -1,0 +1,10 @@
+pygame
+pydantic>=2
+./mazegenerator-00001/mazegenerator-2.1.0-py3-none-any.whl
+
+# Packaging (make build)
+pyinstaller
+
+# Lint (make lint)
+flake8
+mypy

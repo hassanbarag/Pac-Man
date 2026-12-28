@@ -1,0 +1,42 @@
+PAC-MAN (Linux)
+===============
+
+HOW TO START
+  Run "pac-man" (double click, or ./pac-man in a terminal).
+  To use another configuration file: ./pac-man /full/path/my_config.json
+
+HOW TO PLAY
+  Eat every pacgum to clear the level. There are at least 10 levels.
+  Super-pacgums (in the corners) make the ghosts edible for a few seconds.
+  Touching a ghost that is not edible costs a life.
+  Finish each level before the time runs out.
+
+CONTROLS
+  Arrows or W A S D    move
+  P or ESC             pause
+  ENTER / SPACE        choose a menu entry
+  C                    cheat mode on / off
+
+CHEAT KEYS (only with cheat mode on)
+  N   skip to the next level
+  I   invincible
+  F   freeze the ghosts
+  L   one extra life
+  V   speed boost (twice as fast)
+
+CONFIGURATION (config.json, next to the game)
+  Lines starting with # are comments. A missing or invalid value is
+  replaced by its default and a warning is printed in the terminal.
+
+  highscore_filename       file that keeps the top 10   (highscores.json)
+  lives                    lives at the start, 1-99                  (3)
+  pacgum                   pacgums per level                        (42)
+  points_per_pacgum        points for a pacgum                      (10)
+  points_per_super_pacgum  points for a super-pacgum                (50)
+  points_per_ghost         points for eating a ghost               (200)
+  seed                     maze of level 1, 0 = random              (42)
+  level_max_time           seconds per level, 10-3600               (90)
+  edible_duration          seconds the ghosts stay edible, 1-60      (7)
+  ghost_respawn_delay      seconds an eaten ghost waits, 1-60        (5)
+  levels                   list of levels, each with any of:
+                           width, height (5-28), seed, level_max_time
