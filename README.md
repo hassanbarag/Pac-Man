@@ -6,7 +6,6 @@ Collect pacgums, avoid four chasing ghosts, use power-ups and complete every lev
 
 <p align="center">
   <img src="assets/gameplay.png" alt="Pac-Man gameplay" width="49%">
-  <img src="assets/main-menu.png" alt="Pac-Man main menu" width="49%" height="490">
 </p>
 
 ## ✨ Features
