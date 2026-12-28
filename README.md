@@ -5,7 +5,8 @@ A classic arcade game remake built with **Python** and **Pygame**, featuring pro
 Collect pacgums, avoid four chasing ghosts, use power-ups and complete every level before time runs out.
 
 <p align="center">
-  <img src="assets/gameplay.png" alt="Pac-Man gameplay">
+  <img src="assets/gameplay.png" alt="Pac-Man gameplay" width="49%">
+  <img src="assets/main-menu.png" alt="Pac-Man main menu" width="49%" height="490">
 </p>
 
 ## ✨ Features
